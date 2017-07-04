@@ -19,7 +19,7 @@
 
             <el-form-item>
               <el-button type="primary" @click="onSubmitForm" :loading="onSubmitLoading">修改</el-button>
-              <el-button @click="$router.back()">取消</el-button>
+              <el-button @click="$router.back()">返回</el-button>
             </el-form-item>
           </el-form>
         </el-col>
