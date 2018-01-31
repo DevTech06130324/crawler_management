@@ -225,13 +225,6 @@
               message: this.$lang[this.$store.state.lang].columns.spider + ' ' + this.$lang[this.$store.state.lang].messages.isNull,
               trigger: 'blur'
             }
-          ],
-          trigger: [
-            {
-              required: true,
-              message: this.$lang[this.$store.state.lang].columns.trigger + ' ' + this.$lang[this.$store.state.lang].messages.isNull,
-              trigger: 'blur'
-            }
           ]
         }
 
