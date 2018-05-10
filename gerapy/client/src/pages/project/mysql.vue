@@ -1,6 +1,6 @@
 <template>
   <div>
-    <el-form ref="form" label-width="80px">
+    <el-form ref="form" label-width="90px">
       <el-form-item :label="$lang[$store.state.lang].columns.host">
         <el-input
           v-model="config.host" class="inline"
@@ -42,9 +42,9 @@
         </el-button>
         <div v-if="config.tables && config.tables.length">
           <div v-for="(tableMap, tableMapKey, tableMapIndex) in config.tables">
-            <el-row style="padding-left: 70px">
+            <el-row style="padding-left: 80px">
               <el-col :span="3">
-                <el-select :placeholder="$lang[$store.state.lang].titles.selectConfig"
+                <el-select :placeholder="$lang[$store.state.lang].titles.selectItem"
                            size="small" v-model="tableMap.item">
                   <el-option
                     v-for="item in items"
@@ -94,7 +94,7 @@
           port: null,
           user: null,
           password: null,
-          database: null
+          database: null,
         }
       },
       items: {
@@ -109,9 +109,7 @@
     },
     methods: {
       onAddTable() {
-        if (!this.config.tables) {
-          this.config.tables = []
-        }
+        console.log(this.config.tables)
         this.config.tables.push({})
         this.$set(this.config, 'tables', this.config.tables)
       },
